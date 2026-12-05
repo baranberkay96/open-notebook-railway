@@ -1,10 +1,10 @@
-# Open Notebook v1 AI Research Assistant: Railway template spec
+# Open Notebook AI Research Assistant: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Open Notebook v1 AI Research Assistant** (LISTINGS_ROUND2 base name; pinned release 1.15.0, project tags use `v`) |
+| Name | **Open Notebook AI Research Assistant** (LISTINGS_ROUND2 base name; pinned release 1.15.0, project tags use `v`) |
 | Description | Private NotebookLM alternative: chat with your sources, generate podcasts. (74 chars, unchanged) |
 | Category | AI/ML |
 | Tags | open-notebook, notebooklm, research, rag, podcast, surrealdb, llm, knowledge-base |

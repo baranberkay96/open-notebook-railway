@@ -1,5 +1,5 @@
 {
-  "name": "Open Notebook v1 AI Research Assistant",
+  "name": "Open Notebook AI Research Assistant",
   "description": "Private NotebookLM alternative: chat with your sources, generate podcasts.",
   "category": "AI/ML",
   "tags": [
@@ -179,5 +179,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Open Notebook v1 AI Research Assistant"
 }
